@@ -1,0 +1,10 @@
+# One search query per line. These are ingested while online so that
+# oxe can answer them after you disconnect.
+# Lines starting with # are ignored.
+
+medical image segmentation public dataset license
+nnU-Net dataset license privacy
+BraTS dataset license
+Medical Segmentation Decathlon license
+public domain medical imaging datasets
+robot control reinforcement learning open dataset license
